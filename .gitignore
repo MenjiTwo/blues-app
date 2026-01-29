@@ -1,0 +1,51 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Node (if any left)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+.mvn/wrapper/maven-wrapper.properties
+
+# Spring Boot
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+*.classpath
+*.project
+*.settings/
+.factorypath
+
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub/
+build/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+android/local.properties
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Logs
+*.log
+server.log
+flutter.log
+
+# Environment variables
+.env
